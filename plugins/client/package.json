@@ -25,15 +25,15 @@
         "gulp-sass": "^2.0.1",
         "gulp-sourcemaps": "^1.5.2",
         "gulp-util": "^3.0.4",
-        "shelljs": "^0.4.0"
+        "shelljs": "^0.10.0"
     },
     "dependencies": {
         "async": "^0.9.0",
         "bell": "^2.9.0",
         "coffee-script": "^1.9.2",
         "dustjs-helpers": "^1.7.1",
-        "dustjs-linkedin": "^2.7.1",
-        "hapi": "^8.5.0",
+        "dustjs-linkedin": "^3.0.1",
+        "hapi": "^18.1.0",
         "hapi-dust": "^1.1.0",
         "underscore": "^1.8.3"
     }
