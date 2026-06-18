@@ -17,7 +17,7 @@
     },
     "homepage": "https://github.com/Icehunter/hapi-stack",
     "devDependencies": {
-        "grunt": "^0.4.5",
+        "grunt": "^1.6.2",
         "grunt-notify": "^0.4.1",
         "grunt-replace": "^0.9.1",
         "gulp": "^3.8.11",
@@ -37,13 +37,13 @@
         "gulp-sourcemaps": "^1.5.2",
         "gulp-util": "^3.0.4",
         "load-grunt-tasks": "^3.1.0",
-        "shelljs": "^0.4.0",
+        "shelljs": "^0.10.0",
         "time-grunt": "^1.1.1"
     },
     "dependencies": {
         "async": "^0.9.0",
         "coffee-script": "^1.9.2",
-        "hapi": "^8.5.0",
+        "hapi": "^18.1.0",
         "moment": "^2.10.3",
         "reloadable-env": "^0.1.0",
         "underscore": "^1.8.3"
